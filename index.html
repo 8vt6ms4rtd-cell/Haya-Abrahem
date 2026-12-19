@@ -1,97 +1,197 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>مشروع هيا إبراهيم</title>
+  <title>دليل تنظيم الوقت للمذاكرة | هيا إبراهيم</title>
   <style>
     :root {
-      --emerald: #046307;
-      --emerald-dark: #024205;
+      --emerald: #d97a9f;
+      --emerald-dark: #b5577c;
       --gold: #d4af37;
-      --light-green: #e8f5e9;
-      --text: #1b2e1d;
+      --light-green: #fdf2f6;
+      --text: #3a1f2b;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
       font-family: system-ui, -apple-system, sans-serif;
       background-color: var(--light-green);
       color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
+      line-height: 1.7;
     }
+
     header {
       background: linear-gradient(135deg, var(--emerald-dark), var(--emerald));
-      color: #fff;
-      padding: 2.5rem 1.25rem;
+      color: #ffffff;
       text-align: center;
+      padding: 2.5rem 1.2rem;
       border-bottom: 4px solid var(--gold);
     }
-    header h1 { font-size: 2rem; margin-bottom: 0.5rem; }
-    header p { color: #f6e7b2; font-size: 1.05rem; }
+
+    header h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      opacity: 0.95;
+    }
+
     main {
-      flex: 1;
-      max-width: 820px;
-      width: 100%;
+      max-width: 850px;
       margin: 2rem auto;
-      padding: 0 1.25rem;
+      padding: 0 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
     }
+
     .card {
-      background: #fff;
+      background-color: #ffffff;
       border-radius: 16px;
-      padding: 1.75rem;
-      border-right: 6px solid var(--gold);
-      box-shadow: 0 8px 24px rgba(4, 99, 7, 0.08);
+      padding: 1.8rem;
+      box-shadow: 0 6px 18px rgba(181, 87, 124, 0.08);
+      border-right: 5px solid var(--gold);
     }
-    .card h2 {
-      color: var(--emerald);
-      margin-bottom: 0.75rem;
-      font-size: 1.4rem;
-    }
-    .card p { line-height: 1.8; margin-bottom: 1rem; }
+
     .badge {
       display: inline-block;
-      background: var(--light-green);
+      border: 1.5px solid var(--gold);
       color: var(--emerald-dark);
-      border: 1px solid var(--gold);
-      padding: 0.35rem 0.85rem;
+      padding: 0.25rem 0.9rem;
       border-radius: 999px;
       font-size: 0.9rem;
       font-weight: 600;
+      margin-bottom: 0.8rem;
+      background-color: #fff9fb;
     }
-    footer {
-      background: var(--emerald-dark);
-      color: #f6e7b2;
-      text-align: center;
-      padding: 1.1rem;
+
+    .card h2 {
+      color: var(--emerald-dark);
+      font-size: 1.4rem;
+      margin-bottom: 0.8rem;
+    }
+
+    ul.tips {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.7rem;
+    }
+
+    ul.tips li {
+      background-color: #fdf5f8;
+      padding: 0.8rem 1rem;
+      border-radius: 10px;
+      border-right: 3px solid var(--emerald);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 0.8rem;
       font-size: 0.95rem;
-      border-top: 3px solid var(--gold);
+    }
+
+    th, td {
+      border: 1px solid #f2d5e0;
+      padding: 0.7rem;
+      text-align: center;
+    }
+
+    th {
+      background-color: var(--emerald);
+      color: #ffffff;
+    }
+
+    tr:nth-child(even) {
+      background-color: #fdf7f9;
+    }
+
+    footer {
+      background-color: var(--emerald-dark);
+      color: #ffffff;
+      text-align: center;
+      padding: 1.4rem 1rem;
+      margin-top: 2.5rem;
+      border-top: 4px solid var(--gold);
+      font-size: 0.95rem;
     }
   </style>
 </head>
 <body>
   <header>
-    <h1>مشروعي المدرسي</h1>
-    <p>نشر رقمي عبر GitHub Pages</p>
+    <h1>دليل تنظيم الوقت للمذاكرة</h1>
+    <p>خطوات عملية تساعد الطالبات على المذاكرة بذكاء وبدون ضغط</p>
   </header>
 
   <main>
     <section class="card">
-      <span class="badge">أخضر زمردي • ذهبي • أخضر فاتح</span>
+      <span class="badge">فكرة الموقع والهدف منه</span>
       <h2>مرحباً بكم</h2>
       <p>
-        هذه الصفحة مخصصة لعرض مشروعي الفردي بتنسيق متناسق يجمع بين الفخامة والوضوح.
+        يهدف هذا الموقع إلى تقديم دليل مبسط وعملي لتنظيم وقت المذاكرة اليومي، ومساعدة الطالبات على رفع التركيز وتقليل التوتر قبل الاختبارات من خلال تقسيم الوقت واستخدام استراتيجيات مذاكرة فعّالة.
       </p>
-      <p>
-        تم إعداد الملف الأساسي <strong>index.html</strong> ونشره مباشرة عبر الإنترنت.
-      </p>
+    </section>
+
+    <section class="card">
+      <span class="badge">نصائح سريعة</span>
+      <h2>أهم 4 خطوات لتنظيم مذاكرتك</h2>
+      <ul class="tips">
+        <li><strong>ابدئي بالمادة الأصعب:</strong> خصصي وقت بداية المذاكرة للمادة التي تحتاج تركيزاً أعلى، لأن نشاط ذهنك يكون في قمته.</li>
+        <li><strong>استخدمي طريقة بومودورو (Pomodoro):</strong> ذاكري لمدة 25 دقيقة بتركيز كامل، ثم خذي استراحة قصيرة لمدة 5 دقائق.</li>
+        <li><strong>أبعدي المشتتات:</strong> ضعي الجوال على الوضع الصامت أو في غرفة أخرى أثناء وقت المذاكرة.</li>
+        <li><strong>راجعي قبل النوم:</strong> مراجعة سريعة لمدة 10 دقائق للملخصات تساعد في تثبيت المعلومات في الذاكرة.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <span class="badge">نموذج تطبيقي</span>
+      <h2>جدول مذاكرة يومي مقترح (بعد المدرسة)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>الفترة</th>
+            <th>النشاط</th>
+            <th>المدة</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>بعد العودة من المدرسة</td>
+            <td>راحة + غداء + قيلولة قصيرة</td>
+            <td>ساعة ونصف</td>
+          </tr>
+          <tr>
+            <td>الفترة الأولى</td>
+            <td>مذاكرة المادة الأساسية أو الأصعب</td>
+            <td>ساعة</td>
+          </tr>
+          <tr>
+            <td>استراحة</td>
+            <td>شرب ماء / حركة خفيفة بدون جوال</td>
+            <td>15 دقيقة</td>
+          </tr>
+          <tr>
+            <td>الفترة الثانية</td>
+            <td>حل الواجبات ومراجعة الدروس اليومية</td>
+            <td>ساعة</td>
+          </tr>
+          <tr>
+            <td>المساء</td>
+            <td>مراجعة سريعة + تجهيز حقيبة الغد</td>
+            <td>20 دقيقة</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
   </main>
 
   <footer>
-    تصميم الطالبة: هيا بمساعدة الذكاء الاصطناعي، وإشراف المعلمة: هدى العتيبي  © 2026
+    تصميم الطالبة: هيا بمساعدة الذكاء الاصطناعي، وإشراف المعلمة: هدى العتيبي © 2026
   </footer>
 </body>
 </html>
